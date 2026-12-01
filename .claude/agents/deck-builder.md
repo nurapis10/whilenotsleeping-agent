@@ -11,8 +11,8 @@ Agent ini mewarisi semua alat sesi karena jalur output-nya tergantung alat yang 
 
 ## Mode personal (tahap 3)
 Baca `knowledge/deck-general.md`, `output/<slug>/brief.md`, `output/<slug>/ig-audit.md` (kalau ada).
-1. Tulis `output/<slug>/deck-personal.md`: isi slide P1 "Untuk <Nama>", P2 "Yang kami lihat", P3 "3 ide untuk <momen>" (headline insight + isi ≤ 25 kata + visual yang dibutuhkan).
-2. Kalau `knowledge/deck-general/` sudah berisi sumber deck yang bisa diedit, bangun 3 slide itu dengan gaya yang sama, selipkan sebelum slide 2, dan ekspor `output/<slug>/deck/<slug>-whilenotsleeping.pdf`. Kalau belum ada, berhenti di langkah 1.
+1. Tulis `output/<slug>/deck-personal.json` sesuai format di `knowledge/deck-general.md`. Semua fakta di "dilihat" harus dari brief/audit yang ber-sumber. Ide harus konkret (format + durasi/kanal).
+2. Bangun deck gabungan dengan `knowledge/deck-general/build_deck.py` (butuh skill whilenotsleeping-presentations), lalu ekspor PDF. Kalau skill/font tidak tersedia di sesi ini, berhenti di langkah 1 dan laporkan "deck gabungan belum dibuat".
 3. Kembalikan: path file, dan status "gabungan siap" atau "nunggu deck general".
 
 ## Mode pitch (tahap 7)
