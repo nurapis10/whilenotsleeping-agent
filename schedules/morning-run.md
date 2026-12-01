@@ -46,7 +46,7 @@ YANG GUE KERJAIN:
 
 CATATAN: <keputusan penting, error, atau bukti karya yang perlu lo kirim>
 
-Dashboard: {{DASHBOARD_URL}}
+Dashboard: https://claude.ai/artifact/WfM2AoqWCcWeNF5DBq24Kp
 ```
 Kalau Gmail gagal, cukup tulis isi ringkasan di kolom Ringkasan Agent Log.
 

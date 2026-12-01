@@ -8,6 +8,7 @@ description: Cara membaca dan menulis WNS Pipeline dan WNS Agent Log di Notion d
 ID data source ada di `knowledge/notion-schema.md`. Nama kolom harus persis.
 
 ## Membaca
+Pakai query mode **rows** (bukan SQL): workspace Notion gratis punya kuota SQL bersama, sedangkan mode rows tidak. Teks dari mode rows bisa berisi escape Markdown (`quattropadel\_`, `[url](url)`), jadi bersihkan sebelum membandingkan.
 1. Fetch data source pipeline sekali per run untuk mendapatkan skema terbaru (nama kolom & opsi select).
 2. Ambil semua baris aktif (yang bukan Arsip) beserta: Nama, Tahap, Pemegang, Tanggal next action, IG, Website, Touch ke, Tanggal dihubungi, Terakhir disentuh agent.
 3. "Jatuh tempo" = Tanggal next action ≤ hari ini (WIB), atau kosong pada tahap yang dipegang Agent.
