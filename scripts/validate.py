@@ -90,8 +90,8 @@ for a in AGENTS:
             errors.append(f"agents/{a}.md: name harus '{a}'")
         if len(fm.get("description", "")) < 60:
             errors.append(f"agents/{a}.md: description terlalu pendek untuk router")
-        if not fm.get("tools"):
-            errors.append(f"agents/{a}.md: tools allowlist wajib diisi")
+        if not fm.get("tools") and "## Akses alat" not in t:
+            errors.append(f"agents/{a}.md: tools allowlist wajib diisi (atau jelaskan di '## Akses alat')")
         if "## Output" not in t:
             errors.append(f"agents/{a}.md: tidak ada section '## Output' (output contract)")
         if "## Batasan" not in t:
