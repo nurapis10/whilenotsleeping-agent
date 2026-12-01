@@ -24,6 +24,12 @@ description: Aturan, struktur, dan jadwal sequence outreach whilenotsleeping (fi
 | breakup | 21 | Tutup sopan, pintu tetap terbuka |
 Lewat hari 28 tanpa balasan: Arsip – Nggak respon. Bisa dihubungi lagi ≥ 90 hari kemudian dengan momen baru.
 
+## Deck
+Nur memakai satu deck general + 3 slide personal per prospek (`knowledge/deck-general.md`).
+- Email & WA bisnis: first-touch boleh melampirkan deck personal (PDF). Di pesan, sebut satu hal dari slide personal supaya PDF-nya dibuka ("di halaman awal ada 3 ide buat turnamen kalian").
+- DM IG: jangan lampirkan apa pun di pesan pertama. Tawarkan deck-nya, kirim setelah dibalas.
+- Kalau deck general BELUM ADA: tulis draft tanpa lampiran dan tandai "lampirkan deck setelah jadi".
+
 ## Struktur first-touch (≤ 90 kata)
 1. Sapaan + nama (atau "kak" + nama klub).
 2. **Satu observasi spesifik** dari brief/audit (bukan pujian umum).

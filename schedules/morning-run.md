@@ -14,7 +14,8 @@ Pakai skill `pipeline-ops`. Pisahkan: (a) jatuh tempo milik Agent, (b) jatuh tem
 Ikuti tabel "Tahap pipeline" di CLAUDE.md:
 - 1 Ditemukan → `researcher`. Kalau ada IG → Tahap 2 (Pemegang Agent, Next action "Audit IG di run laptop"). Kalau tidak → Tahap 3.
 - 2 Antre cek IG → lewati (dikerjakan run laptop). Pengecualian: kalau sudah ≥ 3 hari di tahap 2, lanjutkan ke 3 tanpa audit IG dan catat "IG belum diaudit".
-- 3 Diriset → `outreach-writer` touch `first` → Tahap 4, Pemegang Nur. Maksimal 5 first-touch per hari.
+- 3 Diriset → `outreach-writer` touch `first` + `deck-builder` mode `personal` → Tahap 4, Pemegang Nur. Maksimal 5 first-touch per hari. Kalau deck general masih BELUM ADA, tetap bikin isi 3 slide personal dan tulis di ringkasan "deck general belum ada".
+- Baris dengan Next action berawalan "DITAHAN" jangan disentuh.
 - 5/6 → follow-up sesuai aturan transisi di `pipeline-ops`.
 - 7 Bales/Meeting → `strategist`, lalu `deck-builder` → Tahap 8, Pemegang Nur.
 - 9 Quotation siap (Pemegang Agent) → `pricing-analyst` → Pemegang Nur.

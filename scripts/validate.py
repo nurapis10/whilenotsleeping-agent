@@ -22,7 +22,7 @@ SKILLS = [
 SCHEDULES = ["morning-run", "weekly-review", "ig-check"]
 KNOWLEDGE = [
     "brand", "services", "icp-sport", "portfolio", "rate-card",
-    "sources", "notion-schema",
+    "sources", "notion-schema", "deck-general",
 ]
 CLAUDE_SECTIONS = [
     "## Siapa kita", "## Loop kerja", "## Guardrails", "## Tim spesialis",
