@@ -1,10 +1,10 @@
 # Skema Notion (WNS)
 
-Database dibuat di workspace Notion milik whilenotsleeping (BUKAN workspace Socles).
+Database ada di workspace Notion "Aulia Hafidz's Notion" (akun ahafidz10@gmail.com), BUKAN workspace Socles.
 
-- Parent page: whilenotsleeping HQ — {{NOTION_HQ_PAGE}}
-- WNS Pipeline data source: {{NOTION_PIPELINE_DS}}
-- WNS Agent Log data source: {{NOTION_LOG_DS}}
+- Parent page: whilenotsleeping HQ — https://app.notion.com/p/429aa2d434398118851af1e22b55adab
+- WNS Pipeline data source: `collection://429aa2d4-3439-81ab-b665-000b6af32e66` (database https://app.notion.com/p/429aa2d434398120874ef87f431cc938)
+- WNS Agent Log data source: `collection://429aa2d4-3439-81d0-a899-000b0711bfed` (database https://app.notion.com/p/429aa2d434398170b093dd1879deaad9)
 
 ## WNS Pipeline — kolom (nama persis, jangan diubah)
 | Kolom | Tipe | Isi |
