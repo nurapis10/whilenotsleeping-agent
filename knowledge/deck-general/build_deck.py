@@ -33,12 +33,18 @@ d.cover(["every rally,", "remembered."], sub="sport content & documentation · 2
 # [ slot slide personal P1–P3 ]
 if PERSONAL:
     nm = PERSONAL["nama"]
-    d.statement(["made for", f"{nm.lower()}."], label=f"untuk {nm}", sub=PERSONAL["kenapa"], bg=None)
+    # Opsional "usulan": {"judul": [2 baris pendek], "isi": "usulan + langkah berikutnya"} -> urutan jadi
+    # dilihat -> ide -> usulan (slide "made for" diganti slide usulan). Tanpa key ini urutan lama tetap.
+    usulan = PERSONAL.get("usulan")
+    if not usulan:
+        d.statement(["made for", f"{nm.lower()}."], label=f"untuk {nm}", sub=PERSONAL["kenapa"], bg=None)
     s = d.slide(f"untuk {nm}", "what we", second="noticed.")
     d.kv(s, [tuple(x) for x in PERSONAL["dilihat"]][:4])
     d.mono(s, "sumber: " + PERSONAL.get("sumber", ""), M, BODY_BOTTOM + 0.12, 9)
     s = d.slide(f"untuk {nm}", "three ideas", second=f"for {PERSONAL['momen'].lower()}.")
     d.cards(s, [tuple(x) for x in PERSONAL["ide"]][:3], highlight=0)
+    if usulan:
+        d.statement(usulan["judul"], label=f"untuk {nm} · next step", sub=usulan["isi"], bg=None)
 
 # 2 statement
 d.statement(["sport moves fast.", "your content", "shouldn't lag."], label="why we exist",

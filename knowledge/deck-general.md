@@ -26,6 +26,7 @@ Tiga slide yang diselipkan **tepat setelah cover**:
 Cara bikin:
 1. Tulis `output/<slug>/deck-personal.json`:
    `{"nama", "kenapa" (1 kalimat), "dilihat": [[label, isi] x2–4], "sumber", "momen", "ide": [[judul huruf kecil, isi ≤ 15 kata] x3]}`
+   Opsional: `"usulan": {"judul": [2 baris pendek], "isi": "usulan + langkah berikutnya"}` → urutan jadi dilihat → ide → usulan (slide "made for" diganti). `"catatan"` boleh diisi untuk hal belum terverifikasi (tidak dirender). Contoh: `output/lintas-sentul-2027/`.
 2. Jalankan `python3 knowledge/deck-general/build_deck.py output/<slug>/deck-personal.json output/<slug>/deck/<slug>-whilenotsleeping.pptx`.
 3. Ekspor PDF: `soffice --headless --convert-to pdf --outdir output/<slug>/deck output/<slug>/deck/<slug>-whilenotsleeping.pptx`.
 Contoh jadi: `output/smash-padel-simatupang/`.

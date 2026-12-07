@@ -1,5 +1,9 @@
 # Viva Sports Club Permata Hijau — Outreach
 
+> **Cek segar 2026-12-08 (Selasa):** draft di bawah masih berlaku, nggak ada kabar event 12–13 Des geser (web search 8 Des, nggak ada sumber baru). Kalau kirim hari ini/besok, ganti kalimat penutup jadi:
+> "Karena tinggal 4 hari, boleh call 10 menit besok atau Kamis? Kalau slot dokumentasinya sudah terisi, kami juga bisa bantu konten pasca-opening."
+> Kalau sampai Kamis 10 Des belum terkirim, jangan kirim versi ini lagi: minta agent bikin versi pasca-event (angle: konten setelah opening & turnamen).
+
 ## first — Email — siap kirim Kamis 2026-12-03 WIB
 **Ke:** info@vivasportsclub.com
 **Subjek:** Dokumentasi grand opening & turnamen 12–13 Des

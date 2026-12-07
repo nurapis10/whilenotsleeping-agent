@@ -1,3 +1,5 @@
+> **Cek segar 2026-12-08:** draft masih berlaku. Satu catatan: Queen of the Court yang dirujuk itu event Jun 2025 (sumber reclub.co/m/3TJ58R), belum ada jadwal edisi berikutnya. Kalau lo nggak lihat event itu masih jalan di IG mereka, ganti "kayak Queen of the Court" jadi "kayak turnamen atau sesi komunitas".
+
 ## first — WhatsApp bisnis — siap kirim 2026-12-02
 **Ke:** WA +62 821-1821-7260
 
