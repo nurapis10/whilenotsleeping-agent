@@ -2,6 +2,16 @@
 
 Baca file ini sebelum nulis outreach atau milih prospek. Weekly Review menambah entri baru di atas, dan entri lama diringkas tiap 4 minggu.
 
+## Minggu ke-2 (2026-12-13)
+- Data: 0 dihubungi yang tercatat, 0 bales, reply rate n/a. **Sampel kecil (0 pesan), nggak ada kesimpulan soal angle/segmen/kanal.** Notion masih 404 (workspace Socles), hari ke-11. Gmail: 0 email keluar ke prospek, 0 email masuk dari prospek, dan **7 email ringkasan [WNS] 7–13 Des semuanya belum dibuka**. Jalur cadangan `kirim: ...` (perubahan #3 minggu lalu) nggak dipakai sama sekali. Skrip: `output/_weekly/2026-12-13.py`.
+- Funnel: 15 prospek (Padel 11, Event Lari 3, Run Club 1). Tahap 2: 1 · Tahap 3: 4 · Tahap 4 Draft siap: 10 (umur rata-rata 8,2 hari). Maju minggu ini: 4 (Lintas Sentul 2→4; Racquet, Social Padel House 2→3; HOKA masuk → 3). Prospek baru: 1. Mandek > 7 hari: 7, enam di antaranya draft yang nunggu dikirim Nur (Cak, Smash 11 hari; Viva 10; RESET, JORS, IWHM 8) + Quattro (Tahap 2, 11 hari, nunggu info kenalan Nur).
+- Angle terbaik/terburuk: belum ada data. Segmen paling responsif: belum ada data. Hipotesis minggu 0 tetap berlaku.
+- Temuan: dua minggu berturut-turut, nol pesan keluar. Masalahnya bukan kualitas draft atau stok prospek, tapi **kanal agent → Nur mati**: Notion nggak nyambung dan email harian nggak dibaca. Rem draft (perubahan #1) jalan sesuai rencana, tapi selama antrean nggak turun, agent cuma muter nyegerin draft yang sama (Viva disegarkan 4x, Lintas Sentul lewat batas ideal 11 Des). Itu tenaga terbuang.
+- Yang diubah minggu ini:
+  1. **Berhenti nyegerin draft tiap hari.** Draft Tahap 4 dicek ulang paling sering 1x/minggu (Senin), atau kalau momennya (tanggal event) lewat. Sisanya diam. Draft yang umurnya > 21 hari tanpa data kirim ditandai "Basi — perlu ditulis ulang sebelum kirim" di Catatan, dan nggak dihitung lagi sebagai antrean rem draft.
+  2. **Ringkasan harian dipangkas jadi "3 hal hari ini".** Selama rem draft aktif dan nggak ada kejadian baru (balasan, prospek baru, tenggat ≤ 2 hari), email harian maksimal 5 baris: 3 aksi teratas untuk Nur + status Notion. Daftar lengkap cuma di email Senin. Subjek diawali tenggat paling mepet (mis. `[WNS] Lintas Sentul kirim hari ini`) supaya kelihatan dari notifikasi HP.
+  3. **Fokus antrean ke 3 prospek bertenggat.** Urutan kirim yang disarankan ke Nur dikunci: Lintas Sentul (race 17 Jan) → Viva (pasca-event) → JORS/IWHM (event 2027). Padel tanpa momen bertanggal (Cak, Smash, RESET, Padel Pro, BAS, Gandaria) diturunkan ke "kirim kalau sempat". Prospector tetap dibekukan sampai ada minimal 3 kiriman tercatat.
+
 ## Minggu ke-1 (2026-12-06)
 - Data: 0 dihubungi yang tercatat, 0 bales, reply rate n/a. **Sampel kecil (0 pesan), nggak ada kesimpulan soal angle/segmen/kanal.** Notion nggak kebaca 4 hari (4–6 Des + run ini, connector login ke workspace Socles), jadi Tanggal dihubungi yang diisi Nur nggak kelihatan. Gmail Sent: 0 email ke prospek. Data direkonstruksi dari repo + email ringkasan (skrip: `output/_weekly/2026-12-06.py`).
 - Funnel (tahap terakhir yang diketahui): 14 prospek, semuanya masuk minggu ini. Tahap 2: 4 · Tahap 3: 1 (Padel At Alley, ditahan) · Tahap 4 Draft siap: 9. Stok tahap 1–4 = 14/15. Mandek > 7 hari: 0. Diam ≥ 3 hari: Cak & Smash (draft 2 Des), Viva (draft 3 Des), Quattro (tahap 2, nunggu info kenalan Nur).
