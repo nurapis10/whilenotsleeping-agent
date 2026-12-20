@@ -2,6 +2,16 @@
 
 Baca file ini sebelum nulis outreach atau milih prospek. Weekly Review menambah entri baru di atas, dan entri lama diringkas tiap 4 minggu.
 
+## Minggu ke-3 (2026-12-20)
+- Data: 0 dihubungi yang tercatat, 0 bales, reply rate n/a. **Sampel kecil (0 pesan), tiga minggu berturut-turut, nggak ada kesimpulan soal angle/segmen/kanal.** Notion masih 404 (Socles), hari ke-18. Gmail: 0 email keluar ke prospek, 0 email masuk dari prospek, 8 email [WNS] 13–20 Des semuanya belum dibuka (padahal Nur aktif bales email lain 18 Des). Skrip: `output/_weekly/2026-12-20.py`.
+- Funnel: sama persis dengan minggu lalu. 15 prospek (Tahap 2: 1 · Tahap 3: 4 · Tahap 4: 10). Maju minggu ini: 0. Prospek baru: 0 (prospector dibekukan). Mandek > 7 hari: 15 dari 15. Umur rata-rata draft Tahap 4: 15,2 hari. Per 27 Des, 6 draft lewat 21 hari (Cak, Smash, RESET, Viva, JORS, IWHM).
+- Angle terbaik/terburuk & segmen paling responsif: belum ada data. Hipotesis minggu 0 tetap berlaku.
+- Temuan: perubahan minggu ke-2 (email pendek, subjek bertenggat, urutan kirim dikunci) nggak ngubah apa-apa. Email pendek pun nggak dibuka. Jadi masalahnya bukan format laporan; email [WNS] kemungkinan nggak masuk alur kerja Nur sama sekali, atau Nur lagi sengaja pause (UAS/libur akhir tahun, belum terverifikasi). Agent nggak boleh terus nambah kerja di atas antrean yang nggak bergerak.
+- Yang diubah minggu ini:
+  1. **Mode hemat sampai ada sinyal dari Nur.** Sinyal = Notion kebaca lagi, balasan di thread [WNS], atau ada email ke/dari prospek. Sebelum itu: nggak ada draft baru, nggak ada deck baru, nggak ada riset baru, Tahap 3 tetap ditahan. Morning run cuma cek sinyal + bikin file pending. Tenaga riset disimpan buat minggu pertama Januari.
+  2. **Tandai basi sesuai aturan 21 hari, jangan disegerin.** Mulai Senin 28 Des, draft Tahap 4 yang > 21 hari diberi Catatan "Basi — tulis ulang sebelum kirim" dan keluar dari hitungan rem draft. Lintas Sentul: kalau belum terkirim s/d Senin 28 Des, angle pra-race (17 Jan) dianggap mati → ganti angle pasca-race/edisi berikutnya dan jadwalkan ulang Februari. Viva: versi pasca-event kedaluwarsa 27 Des (2 minggu sesudah event).
+  3. **Geser jendela kirim ke 5–9 Jan 2027.** 24 Des–1 Jan itu libur Natal–tahun baru; pesan dingin ke venue/event organizer di periode ini kemungkinan tenggelam. Begitu ada sinyal, Senin 4 Jan morning run nyiapin satu paket "restart": maks 5 draft segar (prioritas momen bertanggal 2027 + venue independen), sisanya tetap basi.
+
 ## Minggu ke-2 (2026-12-13)
 - Data: 0 dihubungi yang tercatat, 0 bales, reply rate n/a. **Sampel kecil (0 pesan), nggak ada kesimpulan soal angle/segmen/kanal.** Notion masih 404 (workspace Socles), hari ke-11. Gmail: 0 email keluar ke prospek, 0 email masuk dari prospek, dan **7 email ringkasan [WNS] 7–13 Des semuanya belum dibuka**. Jalur cadangan `kirim: ...` (perubahan #3 minggu lalu) nggak dipakai sama sekali. Skrip: `output/_weekly/2026-12-13.py`.
 - Funnel: 15 prospek (Padel 11, Event Lari 3, Run Club 1). Tahap 2: 1 · Tahap 3: 4 · Tahap 4 Draft siap: 10 (umur rata-rata 8,2 hari). Maju minggu ini: 4 (Lintas Sentul 2→4; Racquet, Social Padel House 2→3; HOKA masuk → 3). Prospek baru: 1. Mandek > 7 hari: 7, enam di antaranya draft yang nunggu dikirim Nur (Cak, Smash 11 hari; Viva 10; RESET, JORS, IWHM 8) + Quattro (Tahap 2, 11 hari, nunggu info kenalan Nur).
