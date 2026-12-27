@@ -2,6 +2,16 @@
 
 Baca file ini sebelum nulis outreach atau milih prospek. Weekly Review menambah entri baru di atas, dan entri lama diringkas tiap 4 minggu.
 
+## Minggu ke-4 (2026-12-27)
+- Data: 0 dihubungi yang tercatat, 0 bales, reply rate n/a. **Sampel kecil (0 pesan), empat minggu berturut-turut.** Notion masih 404 (Socles), hari ke-25. Ada notifikasi login Notion baru di Gmail 24 Des, tapi connector agent tetap di Socles. Gmail: 0 email keluar ke prospek, 0 email masuk dari prospek, 8 email [WNS] 20–27 Des belum dibuka. Belum ada jawaban pause/lanjut. Skrip: `output/_weekly/2026-12-27.py`.
+- Funnel: masih sama. 15 prospek (Tahap 2: 1 · Tahap 3: 4 · Tahap 4: 10), maju 0, baru 0, 15/15 mandek. Umur rata-rata draft Tahap 4: 22,2 hari. Sekarang 6 draft udah basi (> 21 hari), dan per 3 Jan semuanya (10/10) basi.
+- Angle terbaik/terburuk & segmen paling responsif: belum ada data. Hipotesis minggu 0 tetap berlaku.
+- Temuan: mode hemat jalan sesuai rencana, jadi biaya agent minggu ini cuma cek sinyal. Per 3 Jan seluruh antrean draft basi, artinya pipeline praktis mulai dari nol lagi. Hasil riset (brief, gap konten, deck personal) masih bisa dipakai, yang perlu ditulis ulang cuma pesannya.
+- Yang diubah minggu ini:
+  1. **Lintas Sentul pindah ke angle pasca-race.** Batas 28 Des lewat tanpa sinyal, jadi angle pra-race (17 Jan) dianggap mati. Next action: draft baru dengan angle "edisi berikutnya + recap 2027", jadwal Februari (cek tanggal race 2027 sudah lewat dan IG-nya posting recap).
+  2. **Paket restart 4 Jan cuma jalan kalau ada sinyal.** Tanpa sinyal sampai Senin 4 Jan, nggak ada draft baru, karena draft yang ditulis ke antrean mati bakal basi lagi. Kalau sinyal datang, restart = maks 5 pesan baru dari riset yang udah ada (prioritas: JORS, IWHM, Lintas Sentul pasca-race, Racquet, Padel Pro Kemang). Draft lama dipindah ke `_to_delete/` lewat run itu, bukan ditambal.
+  3. **Ringkasan 4 minggu dikerjakan di Weekly Review 3 Jan.** Minggu ke-1 baru 3 minggu umurnya, jadi minggu ini belum ada yang diringkas.
+
 ## Minggu ke-3 (2026-12-20)
 - Data: 0 dihubungi yang tercatat, 0 bales, reply rate n/a. **Sampel kecil (0 pesan), tiga minggu berturut-turut, nggak ada kesimpulan soal angle/segmen/kanal.** Notion masih 404 (Socles), hari ke-18. Gmail: 0 email keluar ke prospek, 0 email masuk dari prospek, 8 email [WNS] 13–20 Des semuanya belum dibuka (padahal Nur aktif bales email lain 18 Des). Skrip: `output/_weekly/2026-12-20.py`.
 - Funnel: sama persis dengan minggu lalu. 15 prospek (Tahap 2: 1 · Tahap 3: 4 · Tahap 4: 10). Maju minggu ini: 0. Prospek baru: 0 (prospector dibekukan). Mandek > 7 hari: 15 dari 15. Umur rata-rata draft Tahap 4: 15,2 hari. Per 27 Des, 6 draft lewat 21 hari (Cak, Smash, RESET, Viva, JORS, IWHM).
